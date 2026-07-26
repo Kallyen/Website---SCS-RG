@@ -1,0 +1,8 @@
+{
+  "name": "Multi-Hazard Smart Campus Safety Response Grid",
+  "description": "Smart Campus Safety & Response Grid — real-time hazard detection across campus laboratories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
